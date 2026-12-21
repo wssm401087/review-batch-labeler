@@ -4,6 +4,8 @@
 
 > **维护者说明：** 本项目由「神域算力平台」站长维护和自荐。工具不绑定供应商，`AI_BASE_URL`、`AI_MODEL`、`AI_API_KEY` 可换成任何兼容服务；下文提供神域示例，也有通用用法。
 
+在线介绍页（含两款工具与实测摘要）：https://wssm401087.github.io/md-batch-translate/
+
 同系列另一个免费工具：[md-batch-translate](https://github.com/wssm401087/md-batch-translate)，用于把整个目录的 Markdown／TXT 批量翻译，保留代码块和链接，支持缓存续跑。
 
 ## 它做什么
