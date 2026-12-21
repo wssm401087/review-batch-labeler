@@ -1,0 +1,25 @@
+{
+  "name": "review-batch-labeler",
+  "version": "0.1.0",
+  "description": "Free, dependency-free CLI to classify CSV reviews or support tickets with any OpenAI-compatible API and export an enriched CSV plus summary.",
+  "type": "module",
+  "bin": {
+    "review-batch-labeler": "./bin/review-batch-labeler.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node ./bin/review-batch-labeler.mjs",
+    "check": "node --check ./bin/review-batch-labeler.mjs && node --check ./src/cli.mjs && node --check ./src/csv.mjs && node --check ./src/client.mjs"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "csv",
+    "classification",
+    "reviews",
+    "batch",
+    "openai-compatible"
+  ],
+  "license": "MIT"
+}
